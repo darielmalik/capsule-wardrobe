@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PaduPadan Capsulated Wardrobe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Hero -->
+  <header class="wrap">
+    <nav aria-label="Navigasi utama">
+      <strong>PaduPadan</strong>
+      <div class="nav-links">
+        <a href="#galeri">Galeri</a>
+        <a href="#mix">Mix &amp; Match</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <h1>Lemari lebih lega,<br>pagi lebih ringan.</h1>
+      <p>Beberapa potong pakaian yang saling cocok bisa menghasilkan puluhan tampilan. Temukan kombinasimu di sini.</p>
+      <a class="btn" href="#mix">Coba acak outfit</a>
+      <div class="rail" id="rail" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main>
+    <!-- Bagian Galeri -->
+    <section id="galeri" class="wrap">
+      <h2>Galeri pakaian</h2>
+      <p id="count" aria-live="polite"></p>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- Bagian Mix & Match -->
+    <section id="mix" class="wrap">
+      <h2>Mix &amp; Match</h2>
+      <p>Acak satu set lengkap. Kunci potongan yang kamu suka, lalu acak sisanya.</p>
+      <div class="mix" id="outfit"></div>
+      <div class="actions">
+        <button class="solid" id="shuffle">Acak outfit</button>
+        <button id="saveFav" type="button">Simpan favorit</button>
+        <p id="total"></p>
+      </div>
+      <div class="fav-box" id="favBox" hidden>
+        <h3>Outfit tersimpan</h3>
+        <ul class="fav-list" id="favList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="wrap">
+    <p>&copy; 2026 Capsule Wardrobe · Beli lebih sedikit, pakai lebih sering.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
